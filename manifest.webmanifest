@@ -1,0 +1,13 @@
+{
+  "name": "Welding Theory",
+  "short_name": "Welding Theory",
+  "description": "Big shops have a purchasing department. Lean shops have Welding Theory.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14161a",
+  "theme_color": "#14161a",
+  "icons": [
+    { "src": "logo.webp", "sizes": "1600x1600", "type": "image/webp", "purpose": "any" }
+  ]
+}
